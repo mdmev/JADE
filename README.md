@@ -1,12 +1,19 @@
 # JADE: Translucency Needs a Medium – Editable Subsurface Scattering on Radiant Foam
 
-Official code repository of *JADE: Translucency Needs a Medium – Editable Subsurface Scattering on Radiant Foam*.
-
-**Guillermo Figueroa-Araneda**¹\*, **Héctor Andrade-Loarca**²,³\*, **Shrisudhan Govindarajan**⁴, **Manny Ko**⁵, **Andrea Tagliasacchi**⁴,⁶, **Daniel Cremers**²,³
+## Guillermo Figueroa-Araneda¹\*, Héctor Andrade-Loarca²,³\*, Shrisudhan Govindarajan⁴, Manny Ko⁵, Andrea Tagliasacchi⁴,⁶, Daniel Cremers²,³
 
 ¹ Centro Nacional de Inteligencia Artificial (CENIA) · ² Technical University of Munich · ³ Munich Center for Machine Learning · ⁴ Simon Fraser University · ⁵ Independent Researcher · ⁶ University of Toronto
 
 \* Equal contribution
+
+<div align="center">
+
+[![Project Page](https://img.shields.io/badge/Project-Page-blue?style=for-the-badge&logo=githubpages&logoColor=white)](https://hectorandrade.xyz/jade/)
+[![arXiv](https://img.shields.io/badge/arXiv-Paper-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/html/2611.39801v1)
+
+</div>
+
+This repository contains the official implementation of **JADE: Translucency Needs a Medium – Editable Subsurface Scattering on Radiant Foam**. JADE reconstructs a reflecting surface enclosing an editable scattering medium from multi-view, multi-light images, and simulates light transport inside the same Radiant Foam that renders it. The code has not been released yet; this README will be updated with setup, training and evaluation instructions once it lands.
 
 ![JADE teaser](assets/teaser.png)
 
@@ -16,7 +23,11 @@ Official code repository of *JADE: Translucency Needs a Medium – Editable Subs
 
 Editing a captured object's translucency requires modeling how light travels inside it. Relightable Gaussian splatting methods learn subsurface appearance without recovering a light- and view-independent interior. We propose JADE, which reconstructs a reflecting surface enclosing an editable scattering medium from multi-view, multi-light images. We simulate light transport in the volumetric representation that renders it, a Radiant Foam. Optical constants independent of light and view let us edit translucency without retraining. After fixing the physical model, a learned correction captures unexplained appearance. Under unseen lights, JADE relights real captures as accurately as state-of-the-art Gaussian methods, and unlike them, its medium is editable: edits of the recovered extinction follow reference renders, while scaling the scattering parameters of a Gaussian baseline does not.
 
-## Citation
+## Getting started
+
+Code coming soon.
+
+## BibTeX
 
 ```bibtex
 @article{figueroaaraneda2026jade,
